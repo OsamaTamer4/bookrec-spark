@@ -1,0 +1,21 @@
+# Created by the pipeline, never uploaded
+data/
+outputs/
+tools/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Spark
+metastore_db/
+derby.log
+spark-warehouse/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
